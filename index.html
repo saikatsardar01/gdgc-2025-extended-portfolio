@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Cloud Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Hi, I'm <span class="highlight">Saikat Kumar Sardar</span></h1>
+    <p>Cloud Enthusiast | Firebase Developer | GDGC Member</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm passionate about building serverless applications and exploring cloud technologies.
+      This portfolio is powered entirely by Firebase - from hosting to functions.
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Real-Time Chat App</h3>
+        <p>Built using Firebase Realtime Database and Hosting.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio & Contact App</h3>
+        <p>Serverless contact form with Cloud Functions and Firestore.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+      <p id="formStatus"></p>
+    </form>
+  </section>
+
+  <footer>
+    <p>Made with ☁️ and ❤️ using Firebase</p>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
